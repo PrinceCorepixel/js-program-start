@@ -5,7 +5,7 @@ console.log(typeof bigNumber);
 const hero = ["prince", "raju", "raj", "gopal"];
 let myObj = {
     name: "peinceTejani",
-    aeg: 18,
+    age: 18,
 }
 // function
 let  myFuction = function(){

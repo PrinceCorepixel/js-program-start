@@ -9,10 +9,10 @@ function sum(a, b, c = 4) {
     // console.log(a + b)
     return a + b + c
 }
-result1 = sum(5, 10)
-result2 = sum(5, 15)
-result3 = sum(5, 50)
-result4 = sum(5, 0)
+const result1 = sum(5, 10)
+const result2 = sum(5, 15)
+const result3 = sum(5, 50)
+const result4 = sum(5, 0)
 
 console.log(result1);
 console.log(result2);

@@ -19,5 +19,5 @@
     //     console.log("You  not vote");
     // }
     else {
-        console.log("You can't cote");
+        console.log("You can't vote");
     }
