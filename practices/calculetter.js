@@ -10,4 +10,4 @@ it takes tow number as input form the  user
 */
 
 const obj = { };
-console.log(obj.___proto__ === Object.prototype);
+console.log(Object.getPrototypeOf(obj) === Object.prototype);
